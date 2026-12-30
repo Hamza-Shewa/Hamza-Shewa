@@ -31,27 +31,27 @@ Also on GitHub: [flutter-standards](https://github.com/Hamza-Shewa/flutter-stand
 
 <table>
   <tr>
-    <td width="48"><img src="assets/icons/hawiya.webp" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/hawiya.webp" alt="" width="48" height="48"></td>
     <td><b><a href="https://hawiya.shewa.tech/">Hawiya</a></b><br>Caller ID for Libya, built on consent: a name appears only if the number's owner listed it. Its spam shield works offline. 1,000+ installs on <a href="https://play.google.com/store/apps/details?id=hawiya.shewa.tech">Google Play</a>, also on the <a href="https://apps.apple.com/app/id6834104492">App Store</a>.<br><sub>Flutter, Laravel, Vue, PostgreSQL</sub></td>
   </tr>
   <tr>
-    <td width="48"><img src="assets/icons/whats_required.svg" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/whats_required.svg" alt="" width="48" height="48"></td>
     <td><b><a href="https://needed-docs.shewa.tech/">What's Required</a></b><br>The exact documents and steps for administrative procedures, in one place. On <a href="https://play.google.com/store/apps/details?id=shewa.tech.needed_docs">Google Play</a> and the <a href="https://apps.apple.com/app/id6834169651">App Store</a>.<br><sub>Flutter, Laravel, Filament, PostgreSQL</sub></td>
   </tr>
   <tr>
-    <td width="48"><img src="assets/icons/moqauily.svg" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/moqauily.svg" alt="" width="48" height="48"></td>
     <td><b><a href="https://moqauily.shewa.tech/">Moqauily</a></b><br>Post a renovation, materials or property request and get offers from contractors, stores and realtors in your city. On <a href="https://play.google.com/store/apps/details?id=com.shewatech.moqauily">Google Play</a>.<br><sub>Flutter, BLoC, Laravel, Firebase</sub></td>
   </tr>
   <tr>
-    <td width="48"><img src="assets/icons/cairn.webp" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/cairn.webp" alt="" width="48" height="48"></td>
     <td><b><a href="https://cairn.shewa.tech/">Cairn</a></b><br>A clipboard manager for macOS and Windows with a phone app. Sync is end-to-end encrypted, through your own server or straight over the local network.<br><sub>Swift, .NET, Flutter, Docker</sub></td>
   </tr>
   <tr>
-    <td width="48"><img src="assets/icons/airlink.svg" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/airlink.svg" alt="" width="48" height="48"></td>
     <td><b><a href="https://airlink.shewa.tech/">Airlink</a></b><br>A better manager for Huawei mobile routers: live signal, LTE band selection, APN, DNS and SMS.<br><sub>TypeScript, React, Node.js</sub></td>
   </tr>
   <tr>
-    <td width="48"><img src="assets/icons/interlude.svg" alt="" width="48" height="48"></td>
+    <td width="75"><img src="assets/icons/interlude.svg" alt="" width="48" height="48"></td>
     <td><b>Interlude</b><br>Frame generation for games and video on Windows and Linux, with its own engine and trained models. The source is private.<br><sub>C++, Vulkan, Qt 6, Python</sub></td>
   </tr>
 </table>
